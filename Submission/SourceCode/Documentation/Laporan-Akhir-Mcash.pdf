@@ -1,0 +1,407 @@
+%PDF-1.4
+%Mcash Final Report
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 2112 >>
+stream
+BT
+/F2 22 Tf
+0.07 0.20 0.31 rg
+1 0 0 1 46 792 Tm
+(LAPORAN AKHIR MCASH) Tj
+ET
+BT
+/F1 10 Tf
+0.39 0.45 0.54 rg
+1 0 0 1 46 763 Tm
+(Final quality gate | 13 Desember 2026) Tj
+ET
+0.07 0.72 0.51 RG
+1 w
+46 742 m 549 742 l S
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 729 Tm
+(Status keseluruhan: BELUM DIVERIFIKASI) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 711 Tm
+(Build, navigasi, koneksi database, ekspor CSV, service/repository, integritas database, dan) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 698 Tm
+(   persistensi berhasil pada cakupan yang diuji. Rubrik UAS dosen tidak ditemukan. Penyimpanan CRUD) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 685 Tm
+(   kategori/transaksi/anggaran melalui dialog UI belum diverifikasi.) Tj
+ET
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 670 Tm
+(Identitas proyek) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 652 Tm
+(- VB.NET Windows Forms, .NET 10 net10.0-windows, Microsoft.Data.SqlClient 6.1.3, SQL Server LocalDB) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 639 Tm
+(   McashDB.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 624 Tm
+(- Satu solution/project. Startup Sub Main/Form1 dipertahankan; Form1 menampung MainForm dan enam) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 611 Tm
+(   halaman UserControl.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 596 Tm
+(- Database relasional: Categories, Transactions, Budgets; foreign key, check, unique, indeks dan) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 583 Tm
+(   trigger.) Tj
+ET
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 568 Tm
+(Fitur yang ada) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 550 Tm
+(- CRUD kategori, transaksi dan anggaran; pencarian/filter; validasi; dialog hapus konfirmasi.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 535 Tm
+(- Ringkasan dari data aktual, laporan dengan filter dan CSV UTF-8, pengaturan dan uji koneksi.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 520 Tm
+(- Nilai memakai Decimal dan DECIMAL\(18,2\); tampilan Rupiah Indonesia.) Tj
+ET
+BT
+/F1 8 Tf
+0.39 0.45 0.54 rg
+1 0 0 1 46 27 Tm
+(Mcash | Laporan akhir | Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2111 >>
+stream
+BT
+/F2 18 Tf
+0.07 0.20 0.31 rg
+1 0 0 1 46 792 Tm
+(Build dan pengujian UI) Tj
+ET
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 767 Tm
+(Build final) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 749 Tm
+(- Solution utama Debug: BERHASIL, 0 warning dan 0 error.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 734 Tm
+(- Solution utama Release: BERHASIL, 0 warning dan 0 error.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 719 Tm
+(- Submission/SourceCode Release: BERHASIL, 0 error, 2 laporan NU1900 saat metadata audit NuGet tidak) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 706 Tm
+(   dapat diakses pada jaringan terbatas; tidak ada warning kompilasi VB.) Tj
+ET
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 691 Tm
+(UI manual) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 673 Tm
+(- Enam menu dibuka; header tidak mengulang judul; ukuran normal dan maximized diperiksa.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 658 Tm
+(- Pencarian tanpa hasil dan Reset transaksi/laporan berfungsi; filter jenis Pemasukan memperbarui grid) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 645 Tm
+(   dan total.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 630 Tm
+(- Dialog tambah/edit transaksi dan tambah kategori dapat dibuka dan dibatalkan tanpa mengubah data.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 615 Tm
+(- Ekspor CSV lewat SaveFileDialog berhasil; file berisi header serta dua baris aktual dan dapat dibaca) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 602 Tm
+(   Import-Csv. Excel belum diuji.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 587 Tm
+(- Uji koneksi UI menyebut McashDB berhasil. Aplikasi ditutup normal.) Tj
+ET
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 572 Tm
+(Batas UI) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 554 Tm
+(Simpan CRUD melalui dialog, klik Yes/No pada konfirmasi hapus, filter kalender tanggal, dan F5 di) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 541 Tm
+(   Visual Studio belum diuji. Service/repository tidak dianggap sebagai uji UI.) Tj
+ET
+BT
+/F1 8 Tf
+0.39 0.45 0.54 rg
+1 0 0 1 46 27 Tm
+(Mcash | Laporan akhir | Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2793 >>
+stream
+BT
+/F2 18 Tf
+0.07 0.20 0.31 rg
+1 0 0 1 46 792 Tm
+(Service, data, dan checklist akhir) Tj
+ET
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 767 Tm
+(Pengujian service/repository/database) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 749 Tm
+(Harness database meluluskan 48 assertion \(29 penyiapan, 12 verifikasi proses baru, 7 cleanup\).) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 736 Tm
+(   Mencakup pemasukan/pengeluaran, CRUD service/repository, edit 150000.01, filter rentang tanggal dan) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 723 Tm
+(   kombinasi, total, validasi, duplikasi, foreign key dan persistensi.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 708 Tm
+(Data uji dibersihkan menurut ID. Hitungan akhir kembali ke baseline: 14 kategori, 2 transaksi, 0) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 695 Tm
+(   anggaran; tidak ada kategori bawaan atau data pengguna yang dihapus.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 680 Tm
+(Review memperbaiki formula injection CSV dengan menetralkan prefix formula ASCII/full-width dan) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 667 Tm
+(   memperbaiki refresh laporan gagal agar hasil/total lama dibuang serta ekspor dinonaktifkan. 14) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 654 Tm
+(   assertion CSV lulus.) Tj
+ET
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 639 Tm
+(Kesesuaian UAS) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 621 Tm
+(- BERHASIL: kontrol WinForms, DataGridView dari database, tiga tabel relasional, validasi service,) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 608 Tm
+(   pencarian/filter, persistensi, source, SQL, PDF, screenshot dan petunjuk menjalankan.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 593 Tm
+(- BELUM DIVERIFIKASI: CRUD end-to-end melalui UI, dialog konfirmasi hapus, dan rubrik dosen yang tidak) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 580 Tm
+(   ditemukan.) Tj
+ET
+BT
+/F2 12 Tf
+0.03 0.59 0.41 rg
+1 0 0 1 46 565 Tm
+(Menjalankan) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 547 Tm
+(Siapkan SQL Server LocalDB dan jalankan Database/McashDB.sql. Buka Submission/SourceCode/Mcash.slnx) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 534 Tm
+(   pada Visual Studio 2026, pastikan Mcash startup project, lalu tekan F5. Alternatif: dotnet restore,) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 521 Tm
+(   dotnet build -c Release, dotnet run --project Mcash.vbproj.) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 506 Tm
+(Skrip SQL tidak menghapus database/tabel/data dan tidak memigrasikan skema lama yang berbeda. Lihat) Tj
+ET
+BT
+/F1 9.3 Tf
+0.12 0.16 0.23 rg
+1 0 0 1 46 493 Tm
+(   Documentation/TESTING.md untuk status per skenario.) Tj
+ET
+BT
+/F1 8 Tf
+0.39 0.45 0.54 rg
+1 0 0 1 46 27 Tm
+(Mcash | Laporan akhir | Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000029 00000 n 
+0000000078 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000347 00000 n 
+0000002511 00000 n 
+0000002647 00000 n 
+0000004810 00000 n 
+0000004946 00000 n 
+0000007791 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+7928
+%%EOF

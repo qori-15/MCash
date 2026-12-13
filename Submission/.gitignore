@@ -1,0 +1,27 @@
+# Visual Studio and .NET build outputs
+**/.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.sln.docstates
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.log
+*.bak
+Thumbs.db
+.DS_Store
+
+# Local database files and exports
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+Laporan-Mcash-*.csv
+
+# Local environment/credential files
+.env
+.env.*
